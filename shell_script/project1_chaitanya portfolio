@@ -1,0 +1,28 @@
+#!/bin/bash
+
+#update system
+echo "updating system ....................."
+apt update
+
+#clone your project
+echo "clone project......."
+git clone https://github.com/Chaitanyathite99/chaitanya_portfolio.git
+
+# moving into project dir
+echo "moving dir.........."
+cd chaitanya_portfolio
+
+#check your project file
+echo "checkiung files................"
+ls -la
+
+#insatll dedpendencies
+echo "insatall node.js and npm........"
+sudo apt update
+sudo apt install -y nodejs and npm git
+
+npm install
+
+#run your API
+echo "start your project from API server........"
+npm run api
